@@ -16,7 +16,7 @@ jobs:
           distribution: temurin
           java-version: "21"
 
-      - uses: gradle/actions/gradle-build-action@v4
+      - uses: gradle/actions/setup-gradle@v4
 
       - name: Build Debug APK
         run: ./gradlew assembleDebug --no-daemon
